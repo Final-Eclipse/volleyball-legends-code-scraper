@@ -65,7 +65,6 @@ class BeebomScraper():
                 # if is_expired == True:
                 #     print(row)
 
-
 if __name__ == "__main__":
     scraper = BeebomScraper()
     
